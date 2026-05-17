@@ -24,14 +24,14 @@ Hesabatın arxasında professional relyasion data modeli (Star/Snowflake Schema)
 - **Birlikdə Alınan Məhsullar (Cross-Selling):** Müştərilərin ən çox hansı məhsulları bir yerdə aldığının təyini (Kross-satış strategiyaları üçün).
 - **Zaman Dinamikası:** Satışların günün saatlarına (səhər, günorta, axşam) və həftənin günlərinə görə intensivliyi.
 
-📸 *Dashboard-dan ekran görüntüsünü bura əlavə edin:*
+📸
 ![Market Basket Analysis](market_basket_dashboard.png)
 
 ### 2. Tələb və Təchizat Analizi
 - **Anbar Effektivliyi:** Hansı anbarın daha aktiv işlədiyinin və məhsul dövriyyəsinin sürətinin analizi.
 - **Tələb Proqnozu üçün Hazırlıq:** Satış sürətinə əsasən kritik stok səviyyələrinin izlənilməsi.
 
-📸 *Dashboard-dan ekran görüntüsünü bura əlavə edin:*
+📸
 ![Supply Chain Analysis](supply_chain_dashboard.png)
 
 ---
